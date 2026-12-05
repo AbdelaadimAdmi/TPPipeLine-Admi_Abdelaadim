@@ -31,6 +31,11 @@ Après un build réussi, ajouter ici les captures réelles de la console Jenkins
 
 Ce TP met en place l’intégration continue d’une application Java avec Jenkins. Le `Jenkinsfile` décrit les étapes de récupération du code, de compilation et de tests Maven, puis de lancement de l’application empaquetée. L’archivage du JAR permet de retrouver l’artefact produit dans le build. Le résultat attendu confirme que le cycle complet s’est exécuté correctement.
 
+<img width="679" height="144" alt="image" src="https://github.com/user-attachments/assets/8efcd0c5-3402-4f20-8151-2ba7d1295e3b" />
+
+<img width="511" height="54" alt="image" src="https://github.com/user-attachments/assets/cff18e9f-e45c-4c41-990a-657a5020a619" />
+
+
 ## Dépôt demandé
 
 Nom suggéré : `TPPipeLine-NomPrenom` (remplacer par le nom et prénom de l’étudiant). Après publication, ajouter le lien du dépôt à la remise Google Classroom.
