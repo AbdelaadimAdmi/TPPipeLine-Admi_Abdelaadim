@@ -35,7 +35,3 @@ Ce TP met en place l’intégration continue d’une application Java avec Jenki
 
 <img width="511" height="54" alt="image" src="https://github.com/user-attachments/assets/cff18e9f-e45c-4c41-990a-657a5020a619" />
 
-
-## Dépôt demandé
-
-Nom suggéré : `TPPipeLine-NomPrenom` (remplacer par le nom et prénom de l’étudiant). Après publication, ajouter le lien du dépôt à la remise Google Classroom.
